@@ -1,12 +1,12 @@
-💻 컴퓨터 비전 - Lab 3: Image Classification
-📖 프로젝트 소개
+# 💻 컴퓨터 비전 - Lab 3: Image Classification
+## 📖 프로젝트 소개
 2025년 2학기 서울과학기술대학교 컴퓨터 비전 과목의 세 번째 실습 과제 **Lab 3: Image Classification** 입니다.
 
-이 프로젝트는 PyTorch를 활용하여 이미지 분류 모델을 설계·학습·평가하는 것을 목표로 합니다. 기본적인 합성곱 신경망(CNN)부터 현대적 학습 기법과 아키텍처(ResNet/ DenseNet 등), 그리고 Vision Transformer(ViT)까지 단계적으로 구현하고 비교합니다.
+이 프로젝트는 PyTorch를 활용하여 이미지 분류 모델을 설계·학습·평가하는 것을 목표로 합니다. 기본적인 합성곱 신경망(CNN)부터 현대적 학습 기법과 아키텍처(ResNet/ DenseNet 등), 그리고 **Vision Transformer(ViT)**까지 단계적으로 구현하고 비교합니다.
 
 본 실습은 총 다섯 개의 하위 과제로 구성됩니다.
 
-✨ 주요 구현 내용
+### ✨ 주요 구현 내용
 1) **Train Convolutional Neural Networks**
    - 간단한 CNN을 설계하고 학습/검증 파이프라인을 구성합니다.
    - 데이터 증강(Flip, Crop, Normalize 등)과 기본 최적화(Optimizer, LR Scheduler)를 적용합니다.
